@@ -31,6 +31,6 @@ TypeScript · Node.js · React · Next.js · Preact · Hono · Fastify · Python
 
 ## Contact
 
-- Email: job.sajad.jafary@gmail.com
-- Resume (Persian): https://jobinja.ir/user/HW-6525822
+- Email: sajadjafaridev@gmail.com
+- Resume (Persian): https://jobinja.ir/user/sajadjafaridev
 - Code samples and a live demo are available in interviews.
